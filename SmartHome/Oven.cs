@@ -26,8 +26,8 @@ namespace SmartHome
 
         public void PrintHeatingEnergy()
         {
-            double enegryLevel = 0;
-            Console.WriteLine($"Oven enegry level: {enegryLevel}");
+            double enegryLevel = 2.5;
+            Console.WriteLine($"{Brand} oven uses {enegryLevel} kWh per day.");
         }
     }
 }

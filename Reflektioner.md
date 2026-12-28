@@ -13,15 +13,15 @@ Lägg `Reflektioner.md` i roten av ditt Git-repo och fyll i filen medan du arbet
 
 **Vad är skillnaden mellan `device is Washer` och `(Washer)device`?** Vad händer om du försöker casta ett kylskåp till en tvättmaskin via en variabel av typen `object`?
 
-_Mitt svar_
+_`device is Washer` är en typ check, `(Washer)device` är typ casting. dvs man kastar typen till en Washer._
 
 **Varför fungerar `washer.StartWash()` när `device.StartWash()` inte gör det?** Hur många tvättmaskiner finns det i exemplet? Jämför med `device is Washer washer`.
 
-_Mitt svar_
+_Metoden StartWash() finns bara på objekt av typen Washer._
 
 **Innan du går vidare** – vilka två metoder tror du att du behöver ändra för att lägga till en kaffebryggare?
 
-_Mitt svar_
+_Jag behöver göra ändringar i både `ReportAllEnergy(devices)` och i `RunMorningRoutine(devices)`_
 
 ## Del 2 – Lägg till en ny apparat
 

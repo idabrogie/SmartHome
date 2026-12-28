@@ -27,8 +27,8 @@ namespace SmartHome
 
         public void PrintWashEnergy()
         {
-            double enegryLevel = 0;
-            Console.WriteLine($"Washing machine enegry level: {enegryLevel}");
+            double enegryLevel = 1.2;
+            Console.WriteLine($"Washing machine uses {enegryLevel} kWh per day");
         }
     }
 }

@@ -20,15 +20,15 @@ namespace SmartHome
             Console.WriteLine("Robot Vaccum: Start cleaning");
         }
 
-        public void StopWash()
+        public void StopCleaning()
         {
             Console.WriteLine("Robot Vaccum: Stop cleaning");
         }
 
-        public void PrintWashEnergy()
+        public void PrintCleaningEnergy()
         {
-            double enegryLevel = 0;
-            Console.WriteLine($"Robot Vaccum enegry level: {enegryLevel}");
+            double enegryLevel = 0.4;
+            Console.WriteLine($"{Brand} robot vaccum uses {enegryLevel} kWh per day.");
         }
     }
 }

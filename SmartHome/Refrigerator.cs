@@ -27,8 +27,8 @@ namespace SmartHome
 
         public void PrintCoolingEnergy()
         {
-            double enegryLevel = 0;
-            Console.WriteLine($"Refrigerator enegry level: {enegryLevel}");
+            double enegryLevel = 3.6;
+            Console.WriteLine($"{Brand} refrigerator uses {enegryLevel} kWh per day");
         }
     }
 }
