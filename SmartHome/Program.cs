@@ -57,6 +57,12 @@ public class Program
                 robotVaccum.StartCleaning();
                 robotVaccum.StopCleaning();
             }
+
+            if (device is CoffeeMachine coffeeMachine)
+            {
+                coffeeMachine.StartBrewing();
+                coffeeMachine.StopBrewing();
+            }
         }
     }
     static void ReportAllEnergy(List<object> devices)

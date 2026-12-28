@@ -28,8 +28,8 @@ _Jag behöver göra ändringar i både `ReportAllEnergy(devices)` och i `RunMorn
 | Vad ändrade jag? | Vad såg jag i morgonrutinen? | Vad såg jag i energirapporten? |
 | --- | --- | --- |
 | Lade bara till kaffebryggaren i listan |ingenting om kaffe | ingenting om kaffe |
-| Uppdaterade även morgonrutinen | | |
-| Uppdaterade även rapporten | | |
+| Uppdaterade även morgonrutinen | då kommer kaffemaskinen med| ingen kaffemaskin|
+| Uppdaterade även rapporten |kaffemaskinen kommer med | kaffemaskinen kommer med |
 
 **Räckte det att byta namn på metoderna?** Vad trodde du? Vad sa kompilatorn om den gemensamma loopen och varför?
 
