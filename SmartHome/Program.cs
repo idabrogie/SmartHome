@@ -20,6 +20,8 @@ public class Program
         RobotVaccum robotVaccum = new RobotVaccum("Xiaomi", 80);
         devices.Add(robotVaccum);
 
+        devices.Add(new CoffeeMachine("Moccamaster", 6));
+
         RunMorningRoutine(devices);
         Console.WriteLine();
         ReportAllEnergy(devices);

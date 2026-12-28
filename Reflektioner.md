@@ -27,7 +27,7 @@ _Jag behöver göra ändringar i både `ReportAllEnergy(devices)` och i `RunMorn
 
 | Vad ändrade jag? | Vad såg jag i morgonrutinen? | Vad såg jag i energirapporten? |
 | --- | --- | --- |
-| Lade bara till kaffebryggaren i listan | | |
+| Lade bara till kaffebryggaren i listan |ingenting om kaffe | ingenting om kaffe |
 | Uppdaterade även morgonrutinen | | |
 | Uppdaterade även rapporten | | |
 
