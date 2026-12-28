@@ -15,12 +15,12 @@ namespace SmartHome
             CupsPerBrew = cupsPerBrew;
         }
 
-        public void StartBrewing()
+        public void TurnOn()
         {
             Console.WriteLine("Coffe machine: Start brewing");
         }
 
-        public void StopBrewing()
+        public void TurnOff()
         {
             Console.WriteLine("Coffe machine: Stop brewing");
         }

@@ -33,9 +33,12 @@ _Jag behöver göra ändringar i både `ReportAllEnergy(devices)` och i `RunMorn
 
 **Räckte det att byta namn på metoderna?** Vad trodde du? Vad sa kompilatorn om den gemensamma loopen och varför?
 
-_Mitt svar_
 
-- [ ] Jag har återställt den fungerande loopen och gjort en commit i Git som jag kan gå tillbaka till i del 7.
+_jag tror inte att det räcker eftersom device är ett objekt. De har inte TurnOn() och TurnOff().
+Kompilatorn sa: fel CS1061: object does not contain a definition for "TurnOn" and no accessible extensiomethod "TurnOn" accepteing a first argument of type "Object" could be found (are you missing a using directive or an assembly reference?) _
+
+
+- [X] Jag har återställt den fungerande loopen och gjort en commit i Git som jag kan gå tillbaka till i del 7.
 
 ## Del 3 – Refaktorera till polymorfism
 

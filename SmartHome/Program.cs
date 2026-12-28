@@ -33,35 +33,35 @@ public class Program
             if(device is Washer)
             {
                 Washer washer = (Washer)device;
-                washer.StartWash();
-                washer.StopWash();
+                washer.TurnOn();
+                washer.TurnOff();
             }
 
             if (device is Refrigerator)
             {
                 Refrigerator refrigerator = (Refrigerator)device;
-                refrigerator.StartCooling();
-                refrigerator.StopCooling();
+                refrigerator.TurnOn();
+                refrigerator.TurnOff();
             }
 
             if (device is Oven)
             {
                 Oven oven = (Oven)device;
-                oven.StartHeating();
-                oven.StopHeating();
+                oven.TurnOn();
+                oven.TurnOff();
             }
 
             if(device is RobotVaccum)
             {
                 RobotVaccum robotVaccum = (RobotVaccum)device;
-                robotVaccum.StartCleaning();
-                robotVaccum.StopCleaning();
+                robotVaccum.TurnOn();
+                robotVaccum.TurnOff();
             }
 
             if (device is CoffeeMachine coffeeMachine)
             {
-                coffeeMachine.StartBrewing();
-                coffeeMachine.StopBrewing();
+                coffeeMachine.TurnOn();
+                coffeeMachine.TurnOff();
             }
         }
     }
@@ -91,6 +91,13 @@ public class Program
                 RobotVaccum robotVaccum = (RobotVaccum)device;
                 robotVaccum.PrintCleaningEnergy();
             }
+
+            if (device is RobotVaccum vaccum)
+            {
+                vaccum.PrintCleaningEnergy();
+            }
+
+
         }
     }
 }
