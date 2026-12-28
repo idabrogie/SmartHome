@@ -4,7 +4,7 @@ using System.Text;
 
 namespace SmartHome
 {
-    internal class RobotVaccum
+    public class RobotVaccum
     {
         public string Brand { get; }
         public int BatteryLevel { get; }

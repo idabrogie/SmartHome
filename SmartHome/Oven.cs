@@ -4,7 +4,7 @@ using System.Text;
 
 namespace SmartHome
 {
-    internal class Oven
+    public class Oven
     {
         public string Brand { get; }
         public int MaxTemperature { get; }

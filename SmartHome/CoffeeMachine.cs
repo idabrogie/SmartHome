@@ -27,9 +27,8 @@ namespace SmartHome
 
         public void PrintBrewingEnergy()
         {
-            double enegryLevel = 0.4;
+            double enegryLevel = 0.3;
             Console.WriteLine($"{Brand} Coffe machine uses {enegryLevel} kWh per day.");
         }
-    }
     }
 }

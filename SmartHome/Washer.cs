@@ -4,7 +4,7 @@ using System.Text;
 
 namespace SmartHome
 {
-    internal class Washer
+    public class Washer
     {
         public string Brand { get; }
         public int CapacityKg { get; }
