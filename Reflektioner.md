@@ -44,11 +44,11 @@ Kompilatorn sa: fel CS1061: object does not contain a definition for "TurnOn" an
 
 **Vad hör hemma i `Appliance`?** Ge ett exempel på något som alla apparater har gemensamt och något som hör till en viss apparat.
 
-_Mitt svar_
+_Alla apparater har ett namn på märke. CupsPerBrew hör bara till coffee machine._
 
 **Vad hände när du försökte ändra `IsOn` direkt i `Main`?** Hur kan du ändra apparatens tillstånd via dess metoder?
 
-_Mitt svar_
+_Det gick inte. jag får meddelande om att det inte finns någon access till set för den propertyn. jag behöver anävnda metoderna TurnOn och TurnOff istället._
 
 ## Del 4 – Låt apparaterna ärva från Appliance
 
