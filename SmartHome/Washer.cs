@@ -14,5 +14,21 @@ namespace SmartHome
             Brand = brand;
             CapacityKg = capacityKg;  
         }
+
+        public void StartWash()
+        {
+            Console.WriteLine("Washing machine: Start washing");
+        }
+
+        public void StopWash()
+        {
+            Console.WriteLine("Washing machine: Stop washing");
+        }
+
+        public void PrintWashEnergy()
+        {
+            double enegryLevel = 0;
+            Console.WriteLine($"Washing machine enegry level: {enegryLevel}");
+        }
     }
 }

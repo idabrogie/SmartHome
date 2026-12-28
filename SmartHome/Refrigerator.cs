@@ -14,5 +14,21 @@ namespace SmartHome
             Brand = brand;
             Temperature = temperature;
         }
+
+        public void StartCooling()
+        {
+            Console.WriteLine("Refrigerator: Start cooling");
+        }
+
+        public void StopCooling()
+        {
+            Console.WriteLine("Refrigerator: Stop cooling");
+        }
+
+        public void PrintCoolingEnergy()
+        {
+            double enegryLevel = 0;
+            Console.WriteLine($"Refrigerator enegry level: {enegryLevel}");
+        }
     }
 }
