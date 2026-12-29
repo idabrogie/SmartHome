@@ -4,23 +4,23 @@ using System.Text;
 
 namespace SmartHome
 {
-    public class Oven
+    public class Oven : Appliance
     {
-        public string Brand { get; }
         public int MaxTemperature { get; }
 
-        public Oven(string brand, int maxTemperature)
+        public Oven(string brand, int maxTemperature) : base(brand, "Kitchen")
         {
-            Brand = brand;
             MaxTemperature = maxTemperature;
         }
-        public void TurnOn()
+        public override void TurnOn()
         {
+            base.TurnOn();
             Console.WriteLine("Oven: start heating");
         }
 
-        public void TurnOff()
+        public override void TurnOff()
         {
+            base.TurnOff();
             Console.WriteLine("Oven: stop heating");
         }
 

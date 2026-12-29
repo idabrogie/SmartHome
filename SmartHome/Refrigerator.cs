@@ -4,24 +4,24 @@ using System.Text;
 
 namespace SmartHome
 {
-    public class Refrigerator
+    public class Refrigerator : Appliance
     {
-        public string Brand { get; }
         public int Temperature { get; }
 
-        public Refrigerator(string brand, int temperature)
+        public Refrigerator(string brand, int temperature) : base(brand, "Kitchen")
         {
-            Brand = brand;
             Temperature = temperature;
         }
 
-        public void TurnOn()
+        public override void TurnOn()
         {
+            base.TurnOn();
             Console.WriteLine("Refrigerator: Start cooling");
         }
 
-        public void TurnOff()
+        public override void TurnOff()
         {
+            base.TurnOff();
             Console.WriteLine("Refrigerator: Stop cooling");
         }
 

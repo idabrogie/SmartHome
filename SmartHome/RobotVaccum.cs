@@ -1,27 +1,23 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
-
-namespace SmartHome
+﻿namespace SmartHome
 {
-    public class RobotVaccum
+    public class RobotVaccum : Appliance
     {
-        public string Brand { get; }
         public int BatteryLevel { get; }
 
-        public RobotVaccum(string brand, int batteryLevel)
+        public RobotVaccum(string brand, int batteryLevel) : base(brand, "Hallway")
         {
-            Brand = brand;
             BatteryLevel = batteryLevel;
         }
 
-        public void TurnOn()
+        public override void TurnOn()
         {
+            base.TurnOn();
             Console.WriteLine("Robot Vaccum: Start cleaning");
         }
 
-        public void TurnOff()
+        public override void TurnOff()
         {
+            base.TurnOff();
             Console.WriteLine("Robot Vaccum: Stop cleaning");
         }
 

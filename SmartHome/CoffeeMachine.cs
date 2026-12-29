@@ -4,25 +4,24 @@ using System.Text;
 
 namespace SmartHome
 {
-    public class CoffeeMachine
+    public class CoffeeMachine : Appliance
     {
-        public string Brand { get; }
         public int CupsPerBrew { get; }
 
-        public CoffeeMachine(string brand, int cupsPerBrew)
+        public CoffeeMachine(string brand, int cupsPerBrew): base(brand, "Kitchen") 
         {
-            Brand = brand;
             CupsPerBrew = cupsPerBrew;
         }
 
-        public void TurnOn()
+        public override void TurnOn()
         {
+            base.TurnOn();
             Console.WriteLine("Coffe machine: Start brewing");
         }
 
-        public void TurnOff()
+        public override string GetInfo()
         {
-            Console.WriteLine("Coffe machine: Stop brewing");
+            return $"{base.GetInfo()}, capacity: {CupsPerBrew} cups per brew";
         }
 
         public void PrintBrewingEnergy()
