@@ -92,9 +92,9 @@ public class Program
                 robotVaccum.PrintCleaningEnergy();
             }
 
-            if (device is RobotVaccum vaccum)
+            if (device is CoffeeMachine coffeeMachine)
             {
-                vaccum.PrintCleaningEnergy();
+                coffeeMachine.PrintBrewingEnergy();
             }
 
 
