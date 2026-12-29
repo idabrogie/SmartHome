@@ -54,16 +54,16 @@ _Det gick inte. jag får meddelande om att det inte finns någon access till set
 
 **Vad gör `base(brand, room)` i konstruktorn?** Vad gör `base.TurnOn()` i startmetoden?
 
-_Mitt svar_
+`base(brand, room)` _skickar värden vidare till basklassen konstruktor._ `base.TurnOn()` _sätter_ `isOn` _till true, propertyn finns på basklassen._
 
 | Test med en ny tvättmaskin | Min gissning före testet | Vad skrevs ut? | Värdet på `IsOn` efter start |
 | --- | --- | --- | --- |
-| Med `base.TurnOn()` | | | |
-| Utan `base.TurnOn()` | | | |
+| Med `base.TurnOn()` | | |true |
+| Utan `base.TurnOn()` | | |false |
 
 **Hur förklarar du resultatet?** Vilken metod kunde du ta bort från en subklass och ändå anropa? Var fanns koden som kördes?
 
-_Mitt svar_
+_koden som körs finns i basklassen. därför kan man helt ta bort dessa metoder, dvs alla metoder som finns på basklassen kan man ta bort. men de går också att skriva över och ändra genom att använda override_
 
 ## Del 5 – Använd en polymorf lista
 
