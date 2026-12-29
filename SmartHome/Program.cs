@@ -36,35 +36,9 @@ public class Program
     }
     static void ReportAllEnergy(List<Appliance> devices)
     {
-        foreach (object device in devices)
+        foreach (Appliance device in devices)
         {
-            if (device is Washer washer)
-            {
-                washer.PrintWashEnergy();
-            }
-
-            if (device is Refrigerator)
-            {
-                Refrigerator refrigerator = (Refrigerator)device;
-                refrigerator.PrintCoolingEnergy();
-            }
-
-            if (device is Oven)
-            {
-                Oven oven = (Oven)device;
-                oven.PrintHeatingEnergy();
-            }
-
-            if (device is RobotVaccum)
-            {
-                RobotVaccum robotVaccum = (RobotVaccum)device;
-                robotVaccum.PrintCleaningEnergy();
-            }
-
-            if (device is CoffeeMachine coffeeMachine)
-            {
-                coffeeMachine.PrintBrewingEnergy();
-            }
+            Console.WriteLine($"{device.GetInfo()} uses {device.GetDailyEnergyUsage()} kWh per day.");
 
 
         }
