@@ -25,6 +25,8 @@ namespace SmartHome
             Console.WriteLine("Refrigerator: Stop cooling");
         }
 
+        public override double GetDailyEnergyUsage() => 3.6;
+
         public void PrintCoolingEnergy()
         {
             double enegryLevel = 3.6;

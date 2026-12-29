@@ -23,7 +23,7 @@ namespace SmartHome
             base.TurnOff();
             Console.WriteLine("Oven: stop heating");
         }
-
+        public override double GetDailyEnergyUsage() => 2.5;
         public void PrintHeatingEnergy()
         {
             double enegryLevel = 2.5;

@@ -19,6 +19,8 @@ namespace SmartHome
             Console.WriteLine("Washing machine: Start washing");
         }
 
+        public override double GetDailyEnergyUsage() => 1.2;
+
         public void PrintWashEnergy()
         {
             double enegryLevel = 1.2;

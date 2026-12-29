@@ -24,6 +24,8 @@ namespace SmartHome
             return $"{base.GetInfo()}, capacity: {CupsPerBrew} cups per brew";
         }
 
+        public override double GetDailyEnergyUsage() => 0.3;
+
         public void PrintBrewingEnergy()
         {
             double enegryLevel = 0.3;
