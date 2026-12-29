@@ -6,7 +6,7 @@ public class Program
 {
     static void Main()
     {
-        List<object> devices = new List<object>();
+        List<Appliance> devices = new List<Appliance>();
 
         Washer washer = new Washer("LG", 8);
         devices.Add(washer);
@@ -26,46 +26,15 @@ public class Program
         Console.WriteLine();
         ReportAllEnergy(devices);
     }
-    static void RunMorningRoutine(List<object> devices)
+    static void RunMorningRoutine(List<Appliance> devices)
     {
-        foreach (object device in devices)
+        foreach (Appliance device in devices)
         {
-            if(device is Washer)
-            {
-                Washer washer = (Washer)device;
-                washer.TurnOn();
-                washer.TurnOff();
-            }
-
-            if (device is Refrigerator)
-            {
-                Refrigerator refrigerator = (Refrigerator)device;
-                refrigerator.TurnOn();
-                refrigerator.TurnOff();
-            }
-
-            if (device is Oven)
-            {
-                Oven oven = (Oven)device;
-                oven.TurnOn();
-                oven.TurnOff();
-            }
-
-            if(device is RobotVaccum)
-            {
-                RobotVaccum robotVaccum = (RobotVaccum)device;
-                robotVaccum.TurnOn();
-                robotVaccum.TurnOff();
-            }
-
-            if (device is CoffeeMachine coffeeMachine)
-            {
-                coffeeMachine.TurnOn();
-                coffeeMachine.TurnOff();
-            }
+            device.TurnOn();
+            device.TurnOff();
         }
     }
-    static void ReportAllEnergy(List<object> devices)
+    static void ReportAllEnergy(List<Appliance> devices)
     {
         foreach (object device in devices)
         {
