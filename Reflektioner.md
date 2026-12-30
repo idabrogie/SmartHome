@@ -58,8 +58,8 @@ _Det gick inte. jag får meddelande om att det inte finns någon access till set
 
 | Test med en ny tvättmaskin | Min gissning före testet | Vad skrevs ut? | Värdet på `IsOn` efter start |
 | --- | --- | --- | --- |
-| Med `base.TurnOn()` | | |true |
-| Utan `base.TurnOn()` | | |false |
+| Med `base.TurnOn()` | den skriver ut:"Washing machine: Start washing"|  den skrev ut: "Washing machine: Start washing"|true |
+| Utan `base.TurnOn()` |den skriver ut: "Washing machine: Start washing" | det skrev ut: "Washing machine: Start washing"|false |
 
 **Hur förklarar du resultatet?** Vilken metod kunde du ta bort från en subklass och ändå anropa? Var fanns koden som kördes?
 
@@ -71,11 +71,11 @@ _koden som körs finns i basklassen. därför kan man helt ta bort dessa metoder
 
 **Vilken typ valde du för listan?** Vad hände när du försökte lägga till en sträng?
 
-_Mitt svar_
+_Listan ska innehålla objekt av typen Appliance.Eftrsom alla subklasser ärver av den. om jag då lägger till en sträng i listan får jag fel "can not convert string to SmartHome.Appliance"_
 
 **Varför går `device.TurnOn()` att kompilera nu?** Jämför med del 2.
 
-_Mitt svar_
+_eftersom device är en Appliance som har den metoden._
 
 **Vilken kod kördes när du följde anropet?**
 
@@ -86,16 +86,16 @@ _Mitt svar_
 
 **Vad avgjorde vilken metod som kördes?** Vilken kod kunde du ta bort ur morgonrutinen och rapporten?
 
-_Mitt svar_
+_Typcehcken där jag kollade vad för typ av apparat det var och sedan om den hade en override för den metoden.I en kedja av arv är det den mest specifika klassen som har implemnterat metoden som används.._
 
 ### Experiment med basklassen
 
 | Test | Min gissning | Vad hände och varför? |
 | --- | --- | --- |
-| A. Tvättmaskinens egen energimetod är bortkommenterad | | |
-| B. Jag försöker skapa en `Appliance` direkt | | |
-| Jag upprepar B när klassen är abstrakt och konstruktorn fortfarande är publik | | |
-| Jag gör energimetoden abstrakt medan den saknas i `Washer` | | |
+| A. Tvättmaskinens egen energimetod är bortkommenterad |jag får svar 0 eftersom det är angivit i basklassens energi metod. | |
+| B. Jag försöker skapa en `Appliance` direkt |ok, inga problem men den får ingen specifik egenskap med sig som cups per brew. | |
+| Jag upprepar B när klassen är abstrakt och konstruktorn fortfarande är publik |det går itne att skapa instanser av abstrakta klasser. | |
+| Jag gör energimetoden abstrakt medan den saknas i `Washer` | kompileringsfel, den måste implementra den om den inte finns basklassen.| |
 
 **Vilken skillnad gjorde konstruktorns åtkomst?** Jämför `public`, `protected` och `private` för en abstrakt basklass. Vad hände vid anropet från subklassen?
 
@@ -103,7 +103,7 @@ _Mitt svar_
 
 **När passar `virtual` respektive `abstract`?** Använd `GetInfo()` och `GetDailyEnergyUsage()` som exempel. När skulle du upptäcka en bortglömd energimetod i de två varianterna?
 
-_Mitt svar_
+_Virtual passar när man vill möjligöra för subklasser att skriva över metoden. Abstract passar när du vill kräva att subklasser implenterar metoden. tex GetDailyEnergy ger inte så mycket för en abstract metod så där behöver subklasserna ha ett eget svar men getInfo så skulle det kunna finnas någon genrell info som passar alla apparater. Det skulle alltså gå att missa att skriva över en virtuell metod men itne att missa en abstrakt metod._
 
 ## Del 6 – Skapa en SmartHomeController
 
