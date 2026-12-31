@@ -22,11 +22,5 @@
         }
 
         public override double GetDailyEnergyUsage() => 0.4;
-
-        public void PrintCleaningEnergy()
-        {
-            double enegryLevel = 0.4;
-            Console.WriteLine($"{Brand} robot vaccum uses {enegryLevel} kWh per day.");
-        }
     }
 }

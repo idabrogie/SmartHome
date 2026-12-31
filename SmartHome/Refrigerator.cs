@@ -26,11 +26,5 @@ namespace SmartHome
         }
 
         public override double GetDailyEnergyUsage() => 3.6;
-
-        public void PrintCoolingEnergy()
-        {
-            double enegryLevel = 3.6;
-            Console.WriteLine($"{Brand} refrigerator uses {enegryLevel} kWh per day");
-        }
     }
 }

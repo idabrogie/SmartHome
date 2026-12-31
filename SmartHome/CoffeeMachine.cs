@@ -25,11 +25,5 @@ namespace SmartHome
         }
 
         public override double GetDailyEnergyUsage() => 0.3;
-
-        public void PrintBrewingEnergy()
-        {
-            double enegryLevel = 0.3;
-            Console.WriteLine($"{Brand} Coffe machine uses {enegryLevel} kWh per day.");
-        }
     }
 }

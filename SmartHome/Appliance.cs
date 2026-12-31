@@ -4,13 +4,13 @@ using System.Text;
 
 namespace SmartHome
 {
-    public class Appliance
+    public abstract class Appliance
     {
         public string Brand { get; }
         public string Room { get; }
         public bool IsOn { get; protected set; }
 
-        public Appliance(string brand, string room)
+        protected Appliance(string brand, string room)
         {
             Brand = brand;
             Room = room;
@@ -32,9 +32,6 @@ namespace SmartHome
             IsOn = false;
         }
 
-        public virtual double GetDailyEnergyUsage()
-        {
-            return 0;
-        }
+        public abstract double GetDailyEnergyUsage();
     }
 }

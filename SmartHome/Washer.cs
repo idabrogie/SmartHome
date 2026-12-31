@@ -20,11 +20,5 @@ namespace SmartHome
         }
 
         public override double GetDailyEnergyUsage() => 1.2;
-
-        public void PrintWashEnergy()
-        {
-            double enegryLevel = 1.2;
-            Console.WriteLine($"Washing machine uses {enegryLevel} kWh per day");
-        }
     }
 }
