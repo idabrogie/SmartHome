@@ -81,8 +81,10 @@ _eftersom device är en Appliance som har den metoden._
 
 | Objekt i loopen | Metoden jag hamnade i eller utskriften jag såg |
 | --- | --- |
-| Tvättmaskinen | |
-| Robotdammsugaren | |
+| Tvättmaskinen |jag hamande i tvättmaskinens metod och sen till basklassens metod och sen utskriften i subklassens metod |
+| Robotdammsugaren |jag hamande i robotdamsugarens metod och sen till basklassens metod och sen utskriften i subklassens metod |
+
+(var det meningen att de två klasserna skulle ha olika metoder? turnOn() såg likadan ut för tvättmaskinen och damsugaren.)
 
 **Vad avgjorde vilken metod som kördes?** Vilken kod kunde du ta bort ur morgonrutinen och rapporten?
 
@@ -92,10 +94,10 @@ _Typcehcken där jag kollade vad för typ av apparat det var och sedan om den ha
 
 | Test | Min gissning | Vad hände och varför? |
 | --- | --- | --- |
-| A. Tvättmaskinens egen energimetod är bortkommenterad |jag får svar 0 eftersom det är angivit i basklassens energi metod. | |
-| B. Jag försöker skapa en `Appliance` direkt |ok, inga problem men den får ingen specifik egenskap med sig som cups per brew. | |
-| Jag upprepar B när klassen är abstrakt och konstruktorn fortfarande är publik |det går itne att skapa instanser av abstrakta klasser. | |
-| Jag gör energimetoden abstrakt medan den saknas i `Washer` | kompileringsfel, den måste implementra den om den inte finns basklassen.| |
+| A. Tvättmaskinens egen energimetod är bortkommenterad |jag får svar 0 eftersom det är angivit i basklassens energi metod. |jag fick 0. den tar basklassens metod som returnerar 0 |
+| B. Jag försöker skapa en `Appliance` direkt |ok, inga problem men den får ingen specifik egenskap med sig som cups per brew. |det gick bra. klassen är inte abstract |
+| Jag upprepar B när klassen är abstrakt och konstruktorn fortfarande är publik |det går itne att skapa instanser av abstrakta klasser. | jag fick kompileringsfel. får inte skapa en instans av en abstract klass eller interface.|
+| Jag gör energimetoden abstrakt medan den saknas i `Washer` | kompileringsfel, den måste implementra den om den inte finns basklassen.| jag får kompileringsfel: Washer does not implement inherited abstract member "Appliance.GetDailyEnegyUsage()"|
 
 **Vilken skillnad gjorde konstruktorns åtkomst?** Jämför `public`, `protected` och `private` för en abstrakt basklass. Vad hände vid anropet från subklassen?
 
